@@ -1675,7 +1675,7 @@ BEGIN
                             "WARNING:\n\nYou are about to change the TLS certificate verification setting. This may expose you to MITM (man-in-the-middle) attacks. It is recommended you instead import the required certificates into Windows.\n\nAre you sure you want to do this? (you can re-enable it anytime in the preferences menu)"
     IDS_CANCELLING          "Cancelling..."
     IDS_CALCULATING         "Calculating..."
-    IDS_ETA_STRING          "%s (%s uploaded)"
+//     IDS_ETA_STRING          "%s (%s uploaded)"
     IDS_KB_PER_SEC          "%zu KB/Sec"
     IDS_FILE_DOWNLOAD       "File Download"
     IDS_FILE_UPLOAD         "File Upload"
@@ -1716,6 +1716,8 @@ BEGIN
     IDS_CANT_LAUNCH_URL_UNS "The specified link %s couldn't be opened, because Windows returned ""%s"". Most likely, your Windows version does not support directly opening URLs."
     IDS_CONFIRM_UNPIN       "You sure you want to remove this pinned message?\n\n%s (%s)\n\n%s"
     IDS_CONFIRM_UNPIN_TITLE "Discord Messenger - Unpin Message"
+    IDS_ETA_UPLOAD_STRING   "%s (%s uploaded)"
+    IDS_ETA_DOWNLOAD_STRING "%s (%s downloaded)"
 END
 
 #endif    // English (United States) resources

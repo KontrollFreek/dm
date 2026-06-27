@@ -305,7 +305,7 @@
 #define IDS_CERT_SETTING_CONFIRM        744
 #define IDS_CANCELLING                  745
 #define IDS_CALCULATING                 746
-#define IDS_ETA_STRING                  747
+// #define IDS_ETA_STRING                  747
 #define IDS_KB_PER_SEC                  748
 #define IDS_FILE_DOWNLOAD               749
 #define IDS_FILE_UPLOAD                 750
@@ -546,6 +546,9 @@
 #define IDA_GUILD_7                     1314
 #define IDA_GUILD_8                     1315
 #define IDA_GUILD_9                     1316
+// I really don't want to move every single ID
+#define IDS_ETA_UPLOAD_STRING           1317
+#define IDS_ETA_DOWNLOAD_STRING         1318
 
 // Next default values for new objects
 // 
